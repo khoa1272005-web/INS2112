@@ -6,8 +6,6 @@ Homework for INS2053 at VNU-IS.
 
 ## Structure
 
-Each session has its own folder. The club website grows from session to session, so every folder is a complete copy of the site at that point.
-
 | Folder | Topic |
 |---|---|
 | `homework/session-01` | First HTML page |
