@@ -24,4 +24,4 @@ A five-page website for Dice & Tea Club, a student board game club at VNU-IS. It
 
 ## Author
 
-[HỌ VÀ TÊN] - [MÃ SINH VIÊN]
+Đỗ Trọng Đăng Khoa - 23070687

@@ -2,7 +2,7 @@
 
 Homework for INS2053 at VNU-IS.
 
-**Student:** [HỌ VÀ TÊN] - [MÃ SINH VIÊN]
+**Student:** Đỗ Trọng Đăng Khoa - 23070687
 
 ## Structure
 
