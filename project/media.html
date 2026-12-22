@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- Student: [HỌ VÀ TÊN] - [MÃ SINH VIÊN] -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media | Dice &amp; Tea Club</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="images/logo.svg" alt="Dice and Tea Club logo" width="64" height="64">
+    <h1>Dice &amp; Tea Club</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="about.html">About</a>
+        <ul class="dropdown-content">
+          <li><a href="about.html#mission">Our Mission</a></li>
+          <li><a href="about.html#activities">Our Activities</a></li>
+          <li><a href="about.html#team">Meet the Team</a></li>
+          <li><a href="about.html#gallery">Photo Gallery</a></li>
+        </ul>
+      </li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="media.html" class="active">Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main content -->
+  <main>
+    <h2>Club Media</h2>
+    <p>A small taste of the club for anyone who has not visited us yet.</p>
+
+    <!-- Video -->
+    <section class="media-block">
+      <h2>Club intro video</h2>
+      <p>This short animation shows two dice landing on our green table while the tea is served. We play it at the start of every event.</p>
+      <video width="560" height="315" controls preload="metadata" poster="images/video-poster.png">
+        <source src="media/club-intro.mp4" type="video/mp4">
+        <source src="media/club-intro.webm" type="video/webm">
+        Your browser does not support the video element.
+        <a href="media/club-intro.mp4">Download the video</a> instead.
+      </video>
+    </section>
+
+    <!-- Audio -->
+    <section class="media-block">
+      <h2>Club jingle</h2>
+      <p>This is the tune that tells everyone the next round is about to begin. It is twelve seconds long.</p>
+      <audio controls preload="metadata">
+        <source src="media/club-jingle.mp3" type="audio/mpeg">
+        <source src="media/club-jingle.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+        <a href="media/club-jingle.mp3">Download the jingle</a> instead.
+      </audio>
+    </section>
+
+    <!-- Behind the scenes -->
+    <section class="media-block">
+      <h2>Behind the scenes</h2>
+      <p>Members record and edit everything themselves. If you like cameras or sound, <a href="contact.html">come and help</a>.</p>
+      <img src="images/recording.svg" alt="A camera on a tripod and a microphone pointing at a game table" width="600" height="360">
+    </section>
+  </main>
+
+  <!-- Back to top -->
+  <a href="#top" class="back-to-top">Back to Top</a>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Dice &amp; Tea Club, VNU-IS</p>
+    <p>Email: <a href="mailto:hello@diceandtea.example">hello@diceandtea.example</a></p>
+  </footer>
+</body>
+</html>
