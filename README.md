@@ -1,6 +1,6 @@
 # INS2053 - Web Authoring and Web Management
 
-Homework and capstone project for INS2053 at VNU-IS.
+Homework for INS2053 at VNU-IS.
 
 **Student:** [HỌ VÀ TÊN] - [MÃ SINH VIÊN]
 
@@ -25,4 +25,3 @@ Each session has its own folder. The club website grows from session to session,
 | `homework/session-13` | Contact form |
 | `homework/session-14` | CSS dropdown menu and back-to-top link |
 | `homework/session-15` | Responsive design |
-| `project` | Final Dice & Tea Club website (works offline) |
