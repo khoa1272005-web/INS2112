@@ -17,7 +17,6 @@ Each session has its own folder. The club website grows from session to session,
 | `homework/session-05` | Semantic page layout |
 | `homework/session-06` | Three-page site with shared navigation |
 | `homework/session-07` | Google Fonts and typography |
-| `homework/session-08` | Midterm review and table practice |
 | `homework/session-09` | Activities page with a schedule table |
 | `homework/session-10` | Media page with video and audio |
 | `homework/session-11` | Favicon, polish and README |
