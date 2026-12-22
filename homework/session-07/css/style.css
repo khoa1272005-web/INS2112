@@ -1,0 +1,240 @@
+/* Dice & Tea Club - shared stylesheet */
+
+/* Colours used on every page */
+:root {
+  --green: #1d4b3a;
+  --green-dark: #12332a;
+  --red: #b5391f;
+  --yellow: #f2c462;
+  --ink: #22302a;
+  --page: #e9f0eb;
+  --white: #ffffff;
+  --line: #c3d2c8;
+}
+
+/* Page */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--page);
+  color: var(--ink);
+  font-family: 'Be Vietnam Pro', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+  font-family: 'Bricolage Grotesque', Arial, sans-serif;
+  line-height: 1.25;
+}
+
+h1 {
+  color: var(--green);
+  font-size: 2.4em;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  color: var(--red);
+  font-size: 1.8em;
+  font-weight: 700;
+  margin-top: 32px;
+}
+
+h3 {
+  color: var(--green-dark);
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+/* Text */
+p {
+  line-height: 1.75;
+  margin: 0 0 16px;
+  max-width: 680px;
+}
+
+a {
+  color: var(--red);
+}
+
+a:hover {
+  color: var(--green);
+  text-decoration: none;
+}
+
+/* Lists */
+ul {
+  list-style-type: square;
+  padding-left: 24px;
+}
+
+ol {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 12px 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 16px;
+  background-color: var(--green);
+  color: var(--white);
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: var(--white);
+}
+
+header img {
+  margin: 0;
+  border: none;
+}
+
+/* Navigation */
+nav {
+  background-color: var(--green-dark);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  margin: 0;
+}
+
+nav a {
+  display: block;
+  padding: 12px 18px;
+  color: var(--white);
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: var(--green);
+  color: var(--yellow);
+}
+
+nav a.active {
+  background-color: var(--yellow);
+  color: var(--green-dark);
+}
+
+/* Main content */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+main > h2:first-child {
+  margin-top: 8px;
+}
+
+/* Footer */
+footer {
+  padding: 24px 16px;
+  background-color: var(--ink);
+  color: var(--white);
+  text-align: center;
+}
+
+footer p {
+  max-width: none;
+  margin: 0 0 8px;
+}
+
+footer a {
+  color: var(--yellow);
+}
+
+footer a:hover {
+  color: var(--white);
+}
+
+/* Home page */
+.hero {
+  padding: 24px;
+  background-color: var(--white);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hero h2 {
+  margin-top: 8px;
+}
+
+.hero p {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: var(--red);
+  color: var(--white);
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: var(--green);
+  color: var(--white);
+}
+
+/* Photo gallery */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.gallery div {
+  flex: 1 1 240px;
+}
+
+/* Team members */
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.member {
+  flex: 1 1 240px;
+  padding: 16px;
+  background-color: var(--white);
+  border-radius: 8px;
+}
